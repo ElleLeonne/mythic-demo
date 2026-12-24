@@ -1,0 +1,150 @@
+!! Player's Turn
+
+1: Start of Turn phase
+	1a: Refresh --
+		All cards resume normal rotation (0 degrees). Any cards with refresh will have their stock counters 		set to the highest available value of refresh from all available refresh abilities. Any cards or 		resource pools with stockpile will have their counters increased by the sum of all stockpile values 		they have.
+	1b: Triggers --
+		Here's a step for all other, non-mana triggers.
+
+2: Dawn - Main Phase -- The first time players can play cards or respond to abilities. Players may play "Standard" 			spells, and units, only during one of their own main phases unless otherwise stated. 
+
+3: Noon (Combat)
+	3a: Attackers -- Players may rotate any number of deployed units to indicate that they are attacking.
+	3b: Defenders -- Any players being attacked may assign any number of blockers to each attacking unit.
+	3c: Damage -- The attacking player chooses the order and magnitude that damage is assigned. All possible 		      damage must be assigned if able, but players can choose to distribute damage in nonlethal 		      amounts.
+
+4: Dusk - Main Phase -- The current player gets another chance to play standard speed cards.
+
+5: End of Turn - Creatures dying will trigger their abilities in this phase. Players can respond.
+
+--------------------------------------------------------------------------------------------------------------
+
+Rules around resources are scattered throughout reminder text, and so I will compile them comprehensively.
+
+There are 3 resource card types: Estate, Technology, and Leader.
+If the game references a non-card type of resource, that refers to sand, frost, and gunpowder. These may be called "colors" at times.
+
+I will start with resource card types. The three starter resources, which are named "Overgrown Farmstead", "Rundown Lab", and "Uninspiring Lord". for which promotional and homebrew material may change the name of. In addition to starter resources, there are also basic resources, sometimes called tier-0. They are considered upgrades to starter resources, and cannot be included in your deck. A player may instead choose to voluntarily replace their starter resources with basic ones, which start in play at the beginning of the game. The only basic resource included in the example deck is "Prism Laboratory".
+
+When using the Draft format, players must (currently) draft basic resources from packs to use them in game.
+
+It is impossible for a starter or basic resource to "share a name" with a deployable card - that effect just ignores non-deployable resources when checking what matches or not.
+
+Each type pools their cards so that they act like a single card together, sharing all abilities, counters, and rotation state. For example rotating an Estate will rotate all of your Estate cards. Another example is that all cards share the same cooldown timer, so it doesn't make sense to cram several cooldown leaders into the same deck.
+
+Resource cards do not have flat footed and they cannot attack, by default.
+
+There are 4 tiers of resource - Basic, Advanced, Elite, and Divine. Think of it like scoring suits solitaire
+You are stuck with your basic resource cards, meaning you can always play an Advanced resource. You do however need an Advanced Leader already deployed before you can play an Elite Leader. The same is true for requiring an Elite Leader to deploy a Divine one. The same rule applies to Estates and Technology.
+
+You can have your Advanced Leader get destroyed after you've played an Elite one. The Elite one stays, and you can play a Divine one without issue. Elite Leaders do not grant you the ability to ignore their own deployment condition, and would require deploying a different Advanced Leader first before you could play them again.
+
+Estates interact with refresh and yield counters. Estate hate is rare to promote diversity, but frost generally holds it, and makes up for the scarcity with raiding.
+
+Technology uses stockpile and raiding, and is the domain of gunpowder.
+
+Leaders have something less intuitive. When a Leader enters, it will have a life score, similar to your Basic Leader. You gain this much life when the leader enters your Leadership pool.
+
+Leaders cannot currently take damage, but it is being tested. When offering suggestions, we advise that players be aware that simply being a Resource is a huge advantage to a card's power. Treasure Room might be nerfed.
+
+--------------------------------------------------------------------------------------------------------------
+
+!! Comprehensive Terminology Definitions
+
+A note - Many decisions here are made to increase how densely mechanical information can be communicated. We acknowledge this may make onboarding new players more difficult. If you have friends who have never played MTG, consider asking their opinion on how difficult it was to learn Mythic for the first time. The feedback on this is of interest to us.
+
+turn -- A single player's turn, as laid out above.
+temporary -- An effect that expires at the end of the current player's turn.
+round -- The entire period between a player's previous and next "Start of Turn" phases. There is no "universal" 	 round, only relative rounds for each player.
+refresh -- Refers to the start of one's turn (On refresh/when refreshed). There is also an ability Refresh, which is 	   always capitalized.
+non-card deployables -- Sometimes an effect doesn't use the word "card". You can write the stats on a piece of 				paper, and there are non-card promo prints as well. NCD's are identical to tokens in MTG, 			and they cannot be included in your initial 50 card deck.
+deployed -- Any cards or NCD's that are currently in play, minus basic resource cards.
+play -- Playing a card means revealing it, 
+cards in play -- Deployed and/or basic resource cards.
+rotate -- To turn the card sideways 90 degrees. Sometimes called "tapping".
+rotated -- A card that is already turned 90 degrees, sometimes called being "tapped".
+discard -- "discard" is a cost, asking you to put a card from your hand directly into your grave without playing it.
+	 - "when you discard" is a triggered ability that happens when a single effect causes you to discard one or 	   more cards.
+deny -- The act of countering a spell or unit, putting it into your grave instead of in play. (we use "counters" too 	much)
+ability -- Abilities are activated or static text on cards that alter normal gameplay.
+card cost -- The resource symbols on the upper right-hand corner of a card.
+ability cost -- Anything before the colon ":" on an ability, which must be paid to play the ability.
+act -- To "act" means to attack or to use an act symbol as part of an ability's cost. Both rotate the card.
+flat footed -- Deployed units are flat footed, and can't act on the turn they enter.
+resource pool -- There are three resource card types - "Estate", "Technology", and "Leader". Each type pools 		 their cards so that they act like a single card together, sharing all abilities, counters, and 		 rotation state. For example rotating an Estate will rotate all of your Estate cards.
+counters -- Dice or tokens that the game uses to track certain abilities. If a counter bestows an ability (eg: 		    flight counter), that unit loses the ability along with the counter.
+count -- A card's "stock count" is the number of stock counters on that card.
+yield count -- Yield is currently owned the player and not the estate pool, to keep dice management easier.
+attack -- To rotate, signifying they are joining combat.
+attacking -- The state of being in combat.
+raid -- to perform the Raider ability, 
+destroy/kill -- To move a card from the battlefield to the grave.
+
+--------------------------------------------------------------------------------------------------------------
+
+! Effects
+   Effects are not attributes - cards may only have a single counter for normal effects.
+
+frozen - Ice counters prevent units from attacking, defending, or activating abilities. Frozen cards must be set aside, face down by default - and cannot be played - they are still in your hand. You may pay 2 generic resources at any time to remove an ice counter from our own cards. You can also look at them at any time.
+
+! Attributes
+  If a card increases or decreases a special attribute by an unspecified amount, that value is 1.
+
+stock - Stock counters are used by refresh and stockpile to indicate how much production that deployable has remaining.
+
+timed - Timer counters prevent cooldown abilities from being used. Remove one timer counter from each card/pool at the start of each of your mornings.
+
+might - For each might counter on a unit, it gets +1/+1. You can increase might from 0 to 1.
+
+decay - For each decay counter on a unit, it gets -1/-1. You can increase decay from 0 to 1.
+
+decay - For each decay counter on a unit, it gets -1/-1. You can increase decay from 0 to 1.
+
+exhaustion - If this deployable would refresh, remove an exhaustion counter instead - even if it's not in repose.
+
+yield - Yield tracks how much you've developed your estate. It's tracked on the player, to avoid confusion with stock counters.
+
+--------------------------------------------------------------------------------------------------------------
+
+!! Comprehensive Ability Definitions
+! Note: Sometimes cards will conjugate ability names (example: Using "aggression" and "aggressive"). This is normal, and acceptable for syntax and text box length. An "aggressive" card is a card that has the ability "aggression".
+
+Stockpile X -- At the start of each turn, add a stock counter to this. In the event of multiple stockpile abilities, sum all instances of stockpile together to get a singular X value. Stockpile triggers happens instantly, and cannot be responded to.
+
+Refresh X -- At the start of each turn, your highest value refresh triggers for each of your cards/pools. If its stock count is lower, set the card's stock count to this value. Refresh triggers also happen instantly. If a card has both Refresh AND Stockpile, you choose the order that they apply in.
+
+Produces <some effect> -- Shorthand for "Remove a stock counter: <perform some action>". Stock counters come from refresh and stockpile. If the only thing produced is a resource, then this can't be responded to. Producing 1 card means the ability's controller draws a card.
+
+Production <optional value> - <some effect> -- The same effect as "produces", but can also have a numerical value. We also sometimes use this conjugation for grammatical flow.
+
+Aggression -- Cards with aggression ignore flat footed. They can rotate and attack on the turn they deploy.
+
+Cooldown -- Cooldown abilities are only available for cards in play (deployed and/or basic resource cards). An ability with cooldown cannot be used if the card has a timer counter on it. If a number is not mentioned, the value is 1 by default.
+
+Consume -- To remove from the game, skipping the grave.
+
+Raid -- To raid, remove one stock counter from the defending player's Technology supply if able. Regardless of 	whether this was successful, you then add a stock to your own.
+
+Raider -- When dealing direct damage, a unit with raider attempts to remove one stock counter from the defending 	  player's Technology supply if able. Regardless of whether this was successful, you then add a stock 	  	  token to your own Technology supply.
+
+Ranger -- Creatures with ranger don't take damage from other creatures if those creatures are defending.
+
+Reanimate -- To return a unit card from any grave to the battlefield. If the card is no longer a unit, reanimate 	     will fail.
+
+Feral -- Creatures with feral may only be blocked by two or more units.
+
+Flight -- Creatures with flight may block and be blocked only by other creatures with flight.
+
+Raze -- To raze is to move a resource card from your hand to your grave as part of paying an ability cost. If a card has Raze, it can be used from your hand by discarding it for its own cost.
+
+Vampiric -- Creatures with vampiric restore your life as they deal damage.
+
+Villainous -- If a player with villainous would participate in lethal damage against a non-villainous opponent, all non-villainous opponents lose the game instead. If the last villainous player loses, all non-villainous players win the game simultaneously. Villainous players can betray each other without consequences. This has no effect in two-player games.
+
+Standard -- This ability or spell may only be used at standard speed (On your turn, during dawn or dusk, while nobody is waiting on another spell or ability to resolve).
+
+Ascension -- To win the game via divinity, usually by having 100 life.
+
+Advanced Resource -- This has no effect as an ability, and is the designer program's trigger to print the reminder text on introductory product.
+
+Elite Resource -- This has no effect as an ability, and is the designer program's trigger to print the reminder text on introductory product.
