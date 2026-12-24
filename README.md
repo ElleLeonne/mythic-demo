@@ -4,6 +4,8 @@ Our mechanics aim to be legally distinct from MTG, since that's the only part of
 
 Mythic is being unveiled in the wake of unprecedented IP dilution and "card slop" from competing franchises - I wish to play my favorite engine builder, without having to navigate a sea of random cartoons and blatant advertising.
 
+![My Image](./images/oasis.png)
+
 -----------------------------------------------------------------------------------------------
 
 !! Fixing competitive TCGs
