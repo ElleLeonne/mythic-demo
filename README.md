@@ -1,4 +1,4 @@
-!! Forward on Mythic
+# Forward on Mythic
 
 Our mechanics aim to be legally distinct from MTG, since that's the only part of their IP that we can't tread on.
 
@@ -25,13 +25,13 @@ Late game tends to focus on card draw, and even if you get unlucky and run out o
 I hope you all enjoy the brew, and remember to bring dice!
 
 -----------------------------------------------------------------------------------------------
-!! Abridged rules for Mythic
+## Abridged rules for Mythic
 
 If a card alters the rules of the game, the card's effect takes priority over the rules stated here.
 
 -----------------------------------------------------------------------------------------------
 
-!! Setup
+## Setup
 
 Each player must bring a pre-built deck containing 50 cards. These decks may include at most 4 copies of any single card, which is determined by its card name.
 
@@ -43,7 +43,7 @@ Each player draws 7 cards to begin. If you dislike your starting hand, you can m
 
 -----------------------------------------------------------------------------------------------
 
-!! Phases
+## Phases
 
 You don't draw cards at the start of your turn. This ability is instead tied to your leader.
 
@@ -71,7 +71,7 @@ Player's Turns have five phases. nicknamed "morning", "dawn", "noon", "dusk", an
 
 -----------------------------------------------------------------------------------------------
 
-!! Initiative, and the clash.
+## Initiative, and the clash.
 
 This section is nearly identical to MTG (priority and the stack), and can be skipped over by veteren players. 
 
@@ -85,7 +85,7 @@ If an ability would trigger, and there aren't conditionals preventing its activa
 
 -----------------------------------------------------------------------------------------------
 
-!! Resources
+## Resources
 
 This section is the new part.
 
@@ -107,13 +107,12 @@ Estates provide consistent, renewable, easy-access to "power" (called mana elsew
 
 Held power vanishes at the end of each phase, so it is advised that if you convert your stock reserves into power, that you use it immediately.
 
-!! Resource Tiers
+## Resource Tiers
 
 Resources must be played in order, similar to TCG's like Pokémon. A Tier 2 resource cannot be played if you have not yet played a tier 1 resource. The order is "Starter/Basic -> Advanced -> Elite -> Divine"
 
 -----------------------------------------------------------------------------------------------
-
-!! Other subtle differences
+## Other subtle differences
 
 Mythic uses attributes to track stat changes. Deployables can usually only have a single counter of each type - you cannot give a unit two flight counters. Attribute counters however, can scale infinitely high.
 
