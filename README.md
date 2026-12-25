@@ -11,6 +11,7 @@ The sum product of these issues is a canary in the coal mine for soulless mass-p
 I am only one person. I made the decision early to appear professional, rather than struggle-bussing through a hobby that I was inexperienced at. To do the art myself would've taken 6 months. Here, it took ~1 week. Most AI art produced was terrible, and it required considerable patience to deliver what you see here. I appreciate everyone's understanding.
 
 -----------------------------------------------------------------------------------------------
+-----------------------------------------------------------------------------------------------
 
 ## Fixing competitive TCGs
 
@@ -32,6 +33,7 @@ I hope you all enjoy the brew, and remember to bring dice!
 If a card alters the rules of the game, the card's effect takes priority over the rules stated here.
 
 -----------------------------------------------------------------------------------------------
+-----------------------------------------------------------------------------------------------
 
 ## Setup
 
@@ -43,6 +45,7 @@ Each player starts with life equal to the value indicated on your starting/basic
 
 Each player draws 7 cards to begin. If you dislike your starting hand, you can mulligan, which means shuffling it back into your starting deck and drawing 7 replacement cards. If you accept your new starting hand, then for every mulligan beyond the first, you must then put that many cards from your hand on the bottom of your deck.
 
+-----------------------------------------------------------------------------------------------
 -----------------------------------------------------------------------------------------------
 
 ## Phases
@@ -72,6 +75,7 @@ Player's Turns have five phases. nicknamed "morning", "dawn", "noon", "dusk", an
 5: Night - End of Turn - "Temporary" effects will end after all players pass on initiative in this phase. Then the next player in clockwise order takes a turn.
 
 -----------------------------------------------------------------------------------------------
+-----------------------------------------------------------------------------------------------
 
 ## Initiative, and the clash.
 
@@ -85,6 +89,7 @@ Playing cards is typically done at Standard speed. This means that it must be yo
 
 If an ability would trigger, and there aren't conditionals preventing its activation, it does so. Abilities are Non-Card Effects (NCE's), but they still have to resolve, which functions identically to how cards would. Players may respond to them with cards or abilities of their own if they wish to interfere. Multiple unresolved effects resolve in first-in, last-out order - once all players are done responding, the most recently added spell or ability will resolve first, continuing down to the line to oldest one.
 
+-----------------------------------------------------------------------------------------------
 -----------------------------------------------------------------------------------------------
 
 ## Resources
@@ -114,6 +119,8 @@ Held power vanishes at the end of each phase, so it is advised that if you conve
 Resources must be played in order, similar to TCG's like Pokémon. A Tier 2 resource cannot be played if you have not yet played a tier 1 resource. The order is "Starter/Basic -> Advanced -> Elite -> Divine"
 
 -----------------------------------------------------------------------------------------------
+-----------------------------------------------------------------------------------------------
+
 ## Other subtle differences
 
 Mythic uses attributes to track stat changes. Deployables can usually only have a single counter of each type - you cannot give a unit two flight counters. Attribute counters however, can scale infinitely high.
