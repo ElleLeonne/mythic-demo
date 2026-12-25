@@ -13,7 +13,7 @@ I am only one person. I made the decision early to appear professional, rather t
 -----------------------------------------------------------------------------------------------
 -----------------------------------------------------------------------------------------------
 
-## Fixing competitive TCGs
+### Fixing competitive TCGs
 
 Mythic is an attempt to fix the existing issues that games like Magic the Gathering have been ignoring for decades. 
 
@@ -28,14 +28,14 @@ I hope you all enjoy the brew, and remember to bring dice!
 -----------------------------------------------------------------------------------------------
 -----------------------------------------------------------------------------------------------
 
-## Abridged rules for Mythic
+# Abridged rules for Mythic
 
 If a card alters the rules of the game, the card's effect takes priority over the rules stated here.
 
 -----------------------------------------------------------------------------------------------
 -----------------------------------------------------------------------------------------------
 
-## Setup
+### Setup
 
 Each player must bring a pre-built deck containing 50 cards. These decks may include at most 4 copies of any single card, which is determined by its card name.
 
@@ -48,7 +48,7 @@ Each player draws 7 cards to begin. If you dislike your starting hand, you can m
 -----------------------------------------------------------------------------------------------
 -----------------------------------------------------------------------------------------------
 
-## Phases
+### Phases
 
 You don't draw cards at the start of your turn. This ability is instead tied to your leader.
 
@@ -77,7 +77,7 @@ Player's Turns have five phases. nicknamed "morning", "dawn", "noon", "dusk", an
 -----------------------------------------------------------------------------------------------
 -----------------------------------------------------------------------------------------------
 
-## Initiative, and the clash.
+### Initiative, and the clash.
 
 This section is nearly identical to MTG (priority and the stack), and can be skipped over by veteren players. 
 
@@ -92,7 +92,7 @@ If an ability would trigger, and there aren't conditionals preventing its activa
 -----------------------------------------------------------------------------------------------
 -----------------------------------------------------------------------------------------------
 
-## Resources
+### Resources
 
 This section is the new part.
 
@@ -121,7 +121,7 @@ Resources must be played in order, similar to TCG's like Pokémon. A Tier 2 reso
 -----------------------------------------------------------------------------------------------
 -----------------------------------------------------------------------------------------------
 
-## Other subtle differences
+### Other subtle differences
 
 Mythic uses attributes to track stat changes. Deployables can usually only have a single counter of each type - you cannot give a unit two flight counters. Attribute counters however, can scale infinitely high.
 
