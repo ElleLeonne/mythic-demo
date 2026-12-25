@@ -25,6 +25,9 @@ Late game tends to focus on card draw, and even if you get unlucky and run out o
 I hope you all enjoy the brew, and remember to bring dice!
 
 -----------------------------------------------------------------------------------------------
+
+-----------------------------------------------------------------------------------------------
+
 ## Abridged rules for Mythic
 
 If a card alters the rules of the game, the card's effect takes priority over the rules stated here.
