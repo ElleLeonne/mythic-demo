@@ -32,9 +32,6 @@ I hope you all enjoy the brew, and remember to bring dice!
 
 If a card alters the rules of the game, the card's effect takes priority over the rules stated here.
 
------------------------------------------------------------------------------------------------
------------------------------------------------------------------------------------------------
-
 ### Setup
 
 Each player must bring a pre-built deck containing 50 cards. These decks may include at most 4 copies of any single card, which is determined by its card name.
