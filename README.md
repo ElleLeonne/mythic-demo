@@ -25,7 +25,7 @@ Getting mana screwed is also not an issue anymore - any card can be converted in
 
 Late game tends to focus on card draw, and even if you get unlucky and run out of cards, there are plenty of high-tier resource combos to keep you occupied.
 
-I hope you all enjoy the brew, and remember to bring dice!
+I hope you all enjoy the brew.
 
 -----------------------------------------------------------------------------------------------
 -----------------------------------------------------------------------------------------------
