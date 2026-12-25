@@ -113,7 +113,7 @@ Flight -- Creatures with flight may block and be blocked only by other creatures
 
 Exploit -- To exploit is to move a resource card from your hand to your grave as part of paying an ability cost. If a card has Raze, it can be used from your hand by discarding it for its own cost.
 
-Vampiric -- Creatures with vampiric restore your life as they deal damage.
+Vampiric -- Creatures with vampiric restore your life as they deal damage. This happens instantaneously, and is not a trigger - if you would take lethal damage and vampiric would save you, it does and you don't lose yet.
 
 Villainous -- If a player with villainous would participate in lethal damage against a non-villainous opponent, all non-villainous opponents lose the game instead. If the last villainous player loses, all non-villainous players win the game simultaneously. Villainous players can betray each other without consequences. This has no effect in two-player games.
 
