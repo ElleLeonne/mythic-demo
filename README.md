@@ -55,23 +55,39 @@ If you are the first player, your Leader pool starts in repose (turned sideways 
 
 Player's Turns have five phases. nicknamed "morning", "dawn", "noon", "dusk", and "night". These names help shorten rules text.
 
+```
 1: Morning - aka Start of Turn phase
+
 	1a: Refresh step --
+	
 		All cards resume default rotation, ready to act again. Any cards with refresh will have their stock counters set to the highest available value of refresh from all available refresh abilities. Any cards or resource pools with stockpile will have their counters increased by the sum of all stockpile values they have.
+		
 	1b: Trigger step --
+	
 		Here's a step for all other, non-power triggers.
-
-2: Dawn - aka 1st Main phase -- The first time players can play cards or respond to abilities. Players may play "Standard" spells, and units, only during one of their own main phases unless otherwise stated. 
-
+```
+```
+2: Dawn - aka 1st Main phase -- The first time players can play cards or respond to abilities. Players may play "Standard" spells, and units, only during one of their own main phases unless otherwise stated.
+```
+```
 3: Noon - aka Combat phase
+
 	3a: Attackers -- Players may rotate any number of deployed units to indicate that they are attacking.
+	
 	3b: Defenders -- Any players being attacked may assign any number of blockers to each attacking unit.
+	
 	3c: Damage -- The attacking player chooses the order and magnitude that damage is assigned. All possible damage must be assigned if able, but players can choose to distribute damage in nonlethal amounts.
+	
 		3c+: Post-Damage -- Still in the damage phase, creatures will die and their abilities may trigger.
-
+```		
+```
 4: Dusk - aka 2nd Main phase -- The current player gets another chance to play standard speed cards.
-
+```
+```
 5: Night - End of Turn - "Temporary" effects will end after all players pass on initiative in this phase. Then the next player in clockwise order takes a turn.
+```
+
+Card's will reference YOUR morning by saying "On refresh". Otherwise, they will say "On each player's refresh" or "Every morning".
 
 -----------------------------------------------------------------------------------------------
 -----------------------------------------------------------------------------------------------
