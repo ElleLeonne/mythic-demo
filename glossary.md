@@ -36,7 +36,7 @@ resource pool -- There are three resource card types - "Estate", "Technology", a
 
 counters -- Dice or tokens that the game uses to track certain abilities. If a counter bestows an ability (eg: flight counter), that unit loses the ability along with the counter.
 
-count -- A card's "stock count" is the number of stock counters on that card.
+count -- Example: A card's "stock count" is the number of stock counters on that card.
 
 deny -- The act of countering a spell or unit, putting it into your grave instead of in play. (we use "counters" too much elsewhere)
 
