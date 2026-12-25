@@ -102,7 +102,7 @@ Initiative, sometimes called "priority" by veteran TCG players, means that the c
 
 Playing cards is typically done at Standard speed. This means that it must be your turn, while you have priority, and while the clash is empty, in order for you to play that card or activate the ability. Abilities are "quick" by default, as are some spells. Quick-speed actions require only that you have the initiative to play.
 
-If an ability would trigger, and there aren't conditionals preventing its activation, it does so. Abilities are Non-Card Effects (NCE's), but they still have to resolve, which functions identically to how cards would. Players may respond to them with cards or abilities of their own if they wish to interfere. Multiple unresolved effects resolve in first-in, last-out order - once all players are done responding, the most recently added spell or ability will resolve first, continuing down to the line to oldest one.
+If an ability would trigger, and there aren't conditionals preventing its activation, it does so. Abilities are Non-Card Effects, but they still have to resolve, which functions identically to how cards would. Players may respond to them with cards or abilities of their own if they wish to interfere. Multiple unresolved effects resolve in first-in, last-out order - once all players are done responding, the most recently added spell or ability will resolve first, continuing down the line to the oldest one.
 
 -----------------------------------------------------------------------------------------------
 -----------------------------------------------------------------------------------------------
