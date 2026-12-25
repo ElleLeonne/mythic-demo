@@ -28,6 +28,8 @@ ability cost -- Anything before the colon ":" on an ability, which must be paid 
 
 act -- To "act" means to attack or to use an action symbol (currently a circular clockwise arrow) as part of an ability's cost. Both rotate the card.
 
+recover -- To return a deployable to its upright position WITHOUT refreshing it, sometimes called "untapping" (currently a circular counter-clockwise arrow) 
+
 in repose -- A card that is already turned 90 degrees, sometimes called being "tapped".
 
 flat footed -- Deployed units are flat footed, and can't act on the turn they enter.
