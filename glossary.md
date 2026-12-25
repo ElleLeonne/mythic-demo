@@ -111,7 +111,7 @@ Feral -- Creatures with feral may only be blocked by two or more units.
 
 Flight -- Creatures with flight may block and be blocked only by other creatures with flight.
 
-Raze -- To raze is to move a resource card from your hand to your grave as part of paying an ability cost. If a card has Raze, it can be used from your hand by discarding it for its own cost.
+Exploit -- To exploit is to move a resource card from your hand to your grave as part of paying an ability cost. If a card has Raze, it can be used from your hand by discarding it for its own cost.
 
 Vampiric -- Creatures with vampiric restore your life as they deal damage.
 
