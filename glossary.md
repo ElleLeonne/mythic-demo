@@ -19,6 +19,7 @@ play -- Playing a card means revealing it, paying its cost, and putting it in th
 cards in play -- Deployed units and deployed resources.
 
 discard -- "discard" is a cost or an effect, asking you to put a card from your hand directly into your grave without playing it. If a number is not specified, it is 1 card. "when you discard" is a triggered ability that happens when a single effect causes you to discard one or more cards.
+
 ability -- Abilities are activated or static text on cards that alter normal gameplay.
 
 card cost -- The resource symbols on the upper right-hand corner of a card.
