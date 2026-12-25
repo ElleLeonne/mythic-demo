@@ -12,7 +12,7 @@ I am only one person. I made the decision early to appear professional, rather t
 
 -----------------------------------------------------------------------------------------------
 
-!! Fixing competitive TCGs
+## Fixing competitive TCGs
 
 Mythic is an attempt to fix the existing issues that games like Magic the Gathering have been ignoring for decades. 
 
