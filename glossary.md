@@ -26,7 +26,7 @@ card cost -- The resource symbols on the upper right-hand corner of a card.
 
 ability cost -- Anything before the colon ":" on an ability, which must be paid to play the ability.
 
-act -- To "act" means to attack or to use an act symbol as part of an ability's cost. Both rotate the card.
+act -- To "act" means to attack or to use an action symbol (currently a circular clockwise arrow) as part of an ability's cost. Both rotate the card.
 
 in repose -- A card that is already turned 90 degrees, sometimes called being "tapped".
 
