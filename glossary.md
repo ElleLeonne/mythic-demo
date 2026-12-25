@@ -63,21 +63,21 @@ frozen - Ice counters prevent units from attacking, defending, or activating abi
 polymorph - A generic token to track temporary transfiguration effects. The card will inform you of the effect in question.
 
 ### Attributes
-  If a card increases or decreases a special attribute by an unspecified amount, that value is 1.
+  If a card increases or decreases a special attribute by an unspecified amount, that value is 1. You can increase attributes from 0 to 1.
 
 stock - Stock counters are used by refresh and stockpile to indicate how much production that deployable has remaining.
 
 timed - Timer counters prevent cooldown abilities from being used. Remove one timer counter from each card/pool at the start of each of your mornings.
 
-might - For each might counter on a unit, it gets +1/+1. You can increase might from 0 to 1.
+might - For each might counter on a unit, it gets +1/+1.
 
-decay - For each decay counter on a unit, it gets -1/-1. You can increase decay from 0 to 1.
+heroism - For each heroism counter on a unit, ALL units gets +1/+1.
 
-decay - For each decay counter on a unit, it gets -1/-1. You can increase decay from 0 to 1.
+decay - For each decay counter on a unit, it gets -1/-1.
 
 exhaustion - If this deployable would refresh, remove an exhaustion counter instead - even if it's not in repose.
 
-yield - Yield tracks how much you've developed your estate. It's tracked on the player, to avoid confusion with stock counters.
+yield - Yield tracks how much you've developed your estate. It's tracked on the player, to avoid confusion with stock counters on the estate pool.
 
 --------------------------------------------------------------------------------------------------------------
 --------------------------------------------------------------------------------------------------------------
