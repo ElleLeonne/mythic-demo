@@ -93,7 +93,9 @@ If an ability would trigger, and there aren't conditionals preventing its activa
 
 This section is the new part.
 
-Each player starts with 3 resources in play - they will be either "starter" or "basic" resources, both of which are Tier 0, which function identically. Starter and basic resources are static, and cannot leave play or be destroyed.
+Each player starts with 3 resources in play - they will be either "starter" or "basic" resources, both of which are Tier 0, which function identically. Starter and basic resources are static, and cannot leave play or be destroyed. The starter resources are designed to smooth gameplay out for drafts and for games with awkward outliers and unlucky streaks that the player encounters.
+
+Basics get rid of the training wheels, but they also trust the player to build more consistent and reliable decks to make up for the difference.
 
 Starter resources are openly distributed, and freely available to use for limited events, but basic resources still need to be pulled during draft to include them.
 
