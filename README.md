@@ -2,7 +2,9 @@
 
 Our mechanics aim to be legally distinct from MTG, since that's the only part of their IP that we can't tread on.
 
-Mythic is being unveiled in the wake of unprecedented IP dilution and "card slop" from competing franchises - I wish to play my favorite engine builder, without having to navigate a sea of random cartoons and blatant advertising. As someone who works with AI regularly, I've also begun noticing "ability cannibalism", generative reproduction of existing mechanics in slightly novel ways - at the expense of actual creative card design. The sum product of these issues is a canary in the coal mine for soulless mass-profiteering of a previously beloved franchise.
+Mythic is being unveiled in the wake of unprecedented IP dilution and "card slop" from competing franchises - I wish to play my favorite engine builder, without having to navigate a sea of random cartoons and blatant advertising. As someone who works with AI regularly. I've also begun noticing "ability cannibalism", generative reproduction of existing mechanics in slightly novel ways - at the expense of actual creative card design.
+
+The sum product of these issues is a canary in the coal mine for soulless mass-profiteering of a previously beloved franchise.
 
 ![My Image](./images/oasis.png) ![My Image](./images/prophet.png)
 
