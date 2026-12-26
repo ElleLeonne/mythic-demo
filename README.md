@@ -42,6 +42,8 @@ To start the game, players may choose who goes first. We advise rolling dice for
 
 Each player starts with life equal to the value indicated on your starting/basic leader (30).
 
+All of your starter/basic resources begin in repose (tapped). If you are the first player, also increase your leader's repose by 1 (meaning it won't recover like usual on the first turn of the game).
+
 Each player draws 7 cards to begin. If you dislike your starting hand, you can mulligan, which means shuffling it back into your starting deck and drawing 7 replacement cards. If you accept your new starting hand, then for every mulligan beyond the first, you must then put that many cards from your hand on the bottom of your deck.
 
 -----------------------------------------------------------------------------------------------
@@ -49,9 +51,7 @@ Each player draws 7 cards to begin. If you dislike your starting hand, you can m
 
 ### Phases
 
-You don't draw cards at the start of your turn. This ability is instead tied to your leader. Leaders begin the game in repose (tapped).
-
-If you are the first player, also increase your Leader's pool's exhaustion by 1 (meaning it won't refresh on the first morning like usual).
+You don't draw cards at the start of your turn. This ability is instead tied to your leader.
 
 Player's Turns have five phases. nicknamed "morning", "dawn", "noon", "dusk", and "night". These names help shorten rules text.
 
