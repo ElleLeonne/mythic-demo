@@ -42,7 +42,7 @@ To start the game, players may choose who goes first. We advise rolling dice for
 
 Each player starts with life equal to the value indicated on your starting/basic leader (30).
 
-All of your starter/basic resources begin in repose (tapped). If you are the first player, also increase your leader's repose by 1 (meaning it won't recover like usual on the first turn of the game).
+All of your starter/basic resources begin in repose (tapped). If you are the first player, also increase your leader's exhaustion by 1 (meaning it won't recover like usual on the first turn of the game).
 
 Each player draws 7 cards to begin. If you dislike your starting hand, you can mulligan, which means shuffling it back into your starting deck and drawing 7 replacement cards. If you accept your new starting hand, then for every mulligan beyond the first, you must then put that many cards from your hand on the bottom of your deck.
 
