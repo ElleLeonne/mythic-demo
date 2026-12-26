@@ -112,7 +112,6 @@ If an ability would trigger, and there aren't conditionals preventing its activa
 This section is the new part.
 
 ![My Image](./images/board.png)
-
 *(I find the above setup to be the easiest way to handle repose, cooldown, and stockpile. Everyone develops their own system.)*
 
 Each player starts with 3 resources in play - they will be either "starter" or "basic" resources, both of which are Tier 0, which function identically. Starter and basic resources are static, and cannot leave play or be destroyed. The starter resources are designed to smooth gameplay out for drafts and for games with awkward outliers and unlucky streaks that the player encounters.
