@@ -30,7 +30,7 @@ act/action -- To "act" means to attack or to use an action symbol (currently a c
 
 recover -- To return a deployable to its upright position WITHOUT refreshing it, sometimes called "untapping" (currently a circular counter-clockwise arrow) 
 
-in repose -- A card that is already turned 90 degrees, sometimes called being "tapped".
+repose/in repose -- A card that is already turned 90 degrees, sometimes called being "tapped".
 
 fetch -- Search your deck for a card with the stated conditionals, reveal it and put it into your hand, then shuffle. You MUST reveal a fetched card, even if there are no conditionals. You can fail-to-find and put nothing in your hand.
 
