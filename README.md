@@ -49,9 +49,9 @@ Each player draws 7 cards to begin. If you dislike your starting hand, you can m
 
 ### Phases
 
-You don't draw cards at the start of your turn. This ability is instead tied to your leader.
+You don't draw cards at the start of your turn. This ability is instead tied to your leader. Leaders begin the game in repose (tapped).
 
-If you are the first player, your Leader pool starts in repose (turned sideways 90 degrees, sometimes called "being tapped" by TCG veterans) and increase its exhaustion by 1 (meaning it won't refresh in the morning like usual).
+If you are the first player, also increase your Leader's pool's exhaustion by 1 (meaning it won't refresh on the first morning like usual).
 
 Player's Turns have five phases. nicknamed "morning", "dawn", "noon", "dusk", and "night". These names help shorten rules text.
 
