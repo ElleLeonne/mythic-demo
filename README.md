@@ -9,6 +9,7 @@ As someone who works with AI regularly, I've also begun noticing "ability cannib
 The sum product of these issues is a canary in the coal mine for soulless mass-profiteering of a previously beloved franchise.
 
 ![My Image](./images/oasis.png) ![My Image](./images/prophet.png)
+*(Cards in the demo may differ from the alpha for balance reasons)*
 
 I am only one person. I made the decision early to appear professional, rather than struggle-bussing through a hobby that I was inexperienced at. To do the art myself would've taken 6 months. Here, it took ~1 week. Most AI art produced was terrible, and it required considerable patience to deliver what you see here. I appreciate everyone's understanding.
 
