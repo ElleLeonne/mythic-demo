@@ -14,6 +14,8 @@ The sum product of these issues is a canary in the coal mine for soulless mass-p
 
 I am only one person. I made the decision early to appear professional, rather than struggle-bussing through a hobby that I was inexperienced at. To do the art myself would've taken 6 months. Here, it took ~1 week. Most AI art produced was terrible, and it required considerable patience to deliver what you see here. I appreciate everyone's understanding.
 
+I will be spending some free time updating the template to appear less "magicky".
+
 -----------------------------------------------------------------------------------------------
 -----------------------------------------------------------------------------------------------
 
